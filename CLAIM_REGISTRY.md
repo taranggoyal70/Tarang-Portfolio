@@ -11,7 +11,7 @@ Statuses:
 | --- | --- | --- | --- | --- |
 | STUD-001 | First place at the AWS × INRIX Hackathon 2025 | Devpost; résumé | Team result; Tarang product and build contribution documented | Verified |
 | STUD-002 | Delivered a deployed full-stack prototype in 24 hours | Résumé; Devpost | Team delivery | Verified |
-| STUD-003 | The project led to a Highview internship to continue developing the platform | Résumé | Tarang career outcome | Verified |
+| STUD-003 | The project led to a full-time role at Highview developing the platform | Résumé | Tarang career outcome | Verified |
 | STUD-004 | Face-match accuracy percentage | Test set, threshold, sample size, and evaluation note still required | Team/system metric | Pending |
 | MORPHIC-001 | Live prototype with GitHub sync, durable workspace state, approval gates, isolated Codex runs, and pull-request creation | Public repository and live deployment | Independent build | Verified |
 | MORPHIC-002 | Productivity, adoption, faster review, or trust outcome | No user evaluation published | Independent build | Rejected |
@@ -22,7 +22,9 @@ Statuses:
 | BOX-003 | Dashboard work supported a 15% increase in feature adoption | Résumé | Cross-functional outcome | Verified |
 | HASH-001 | Eliminated 20+ weekly reporting hours through Tableau automation | Résumé | Role contribution | Verified |
 | HASH-002 | Upsell analysis informed the roadmap and grew revenue by 10% | Résumé | Business outcome | Verified |
-| AWARD-001 | Seven hackathon and competition-winning projects across 2025-2026 | Updated résumé names Stanford University AI Hackathon (Locus), AWS × INRIX (Studentlytics), YC Stack Auth (Crowd Symphony), AgentForge (Gatekit), and Beta Fund × GMI Cloud (Morphic); prior résumé and user confirmation identify SCU Analytical Showdown (Nazava) and A10 AI Product Manager Hackathon | Team awards | Verified |
+| AWARD-001 | Four winning projects in 2025 | Résumé names A10, Studentlytics, SCU Analytical Showdown, and Crowd Symphony | Team awards | Verified |
+| AWARD-002 | Nine hackathon wins through November 2026 | Four 2025 wins above; Stanford AI, AgentRogue, Beta Fund × GMI Cloud, Syndicate by Maximor, and AssemblyAI in 2026 | Mix of solo and team awards; do not imply every project won first place | Verified |
+| TICK-001 | Tickmark won Track 2: Autonomous Office of the CFO at Syndicate by Maximor | Devpost winner email naming the exact Track 2 prize; public Tickmark repository | Solo build; category winner, not a first- or second-place overall ranking | Verified |
 | CHRONOS-001 | Co-authored “Multivariate Forecasting with Foundation Models: Using Chronos-2 for Economic and Financial Forecasts” | arXiv; résumé | Co-author | Verified |
 
 ## Placement rules

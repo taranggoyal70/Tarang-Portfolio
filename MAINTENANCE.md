@@ -53,4 +53,3 @@ Update `CLAIM_REGISTRY.md` before updating page copy.
 5. Complete `design-qa.md`.
 6. Push through a reviewed pull request.
 7. Verify the production Vercel deployment.
-

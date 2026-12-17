@@ -270,7 +270,7 @@ const MainContainer = () => {
       <div className="hero-copy">
         <div className="hero-status">
           <i aria-hidden="true" />
-          7× Hackathon &amp; Competition Winner
+          9× Hackathon &amp; Competition Winner
         </div>
         <p className="eyebrow">
           AI Product Engineer · Forward-Deployed Builder
@@ -370,12 +370,14 @@ const MainContainer = () => {
         {[0, 1].map((copy) => (
           <div aria-hidden={copy === 1} key={copy}>
             <span>Stanford University AI Hackathon · Locus</span><i />
+            <span>AssemblyAI Hack into Speech · SecondVoice</span><i />
             <span>AWS × INRIX · Studentlytics</span><i />
             <span>Beta Fund × GMI Cloud · Morphic</span><i />
             <span>YC Stack Auth · Crowd Symphony</span><i />
-            <span>AgentForge · Gatekit</span><i />
+            <span>AgentRogue · Gatekit</span><i />
             <span>SCU Analytical Showdown · Nazava</span><i />
             <span>A10 AI Product Manager Hackathon</span><i />
+            <span>Syndicate by Maximor · CFO Track · Tickmark</span><i />
           </div>
         ))}
       </div>
@@ -534,22 +536,22 @@ const MainContainer = () => {
     <section className="section archive-section" aria-labelledby="archive-title">
       <div className="section-heading archive-heading">
         <div>
-          <p className="eyebrow">More shipped work</p>
+          <p className="eyebrow">Ranked portfolio</p>
           <h2 id="archive-title">
-            More products I’ve <em>shipped.</em>
+            My strongest work, <em>ranked.</em>
           </h2>
         </div>
         <p>
-          A curated selection from 31 public repositories. Award labels appear
-          only on projects that won.
+          A ranked view of my strongest work, followed by more shipped
+          projects. Award labels appear only on projects that won.
         </p>
       </div>
 
-      <div className="award-ledger" aria-label="Seven award-winning projects">
+      <div className="award-ledger" aria-label="Nine award-winning projects">
         <div className="award-ledger-intro">
           <MdEmojiEvents aria-hidden="true" />
           <div>
-            <strong>7× winner</strong>
+            <strong>9× winner</strong>
             <span>Across the full portfolio</span>
           </div>
         </div>
